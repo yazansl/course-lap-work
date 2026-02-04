@@ -1,2 +1,6 @@
-# course-lap-work
-This repository contains my course work and practice for Advanced Internet Technology, focusing on web development.
+Course Technologies
+| Technology | Description |
+|-----------|-------------|
+| Laravel | Backend framework for web applications |
+| Next.js | React framework for frontend development |
+| Flutter | Framework for building mobile applications |
